@@ -1,0 +1,32 @@
+
+:root {
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --sub: #4b5563;
+  --accent: #2563eb;
+  --border: #dbe3f0;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.75; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+header { background: linear-gradient(135deg, #1d4ed8, #2563eb 45%, #60a5fa); color: white; padding: 42px 0 28px; }
+.container { width: min(1100px, calc(100% - 32px)); margin: 0 auto; }
+nav { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; }
+nav a { color: white; padding: 9px 14px; border: 1px solid rgba(255,255,255,0.28); border-radius: 999px; background: rgba(255,255,255,0.08); }
+main { padding: 28px 0 50px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 24px; margin-bottom: 18px; box-shadow: 0 8px 24px rgba(30,41,59,0.05); }
+.hero { padding: 28px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; }
+.list-grid { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+.mini-card { background: #f8fbff; border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+.badge { display:inline-block; padding: 5px 10px; border-radius:999px; background:#dbeafe; color:#1d4ed8; font-size:14px; margin-bottom:10px; }
+footer { background:#e8eefb; padding: 24px 0; color:#334155; }
+ol, ul { padding-left: 22px; }
+blockquote { margin: 0; padding: 16px 20px; background:#eff6ff; border-left: 5px solid #2563eb; border-radius: 10px; }
+.page-links { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:24px; }
+.page-links a { background:#eff6ff; padding:10px 14px; border-radius: 12px; border:1px solid #bfdbfe; }
+.small { color: var(--sub); font-size: 15px; }
+@media (max-width: 860px) { .grid-2, .grid-3, .list-grid { grid-template-columns: 1fr; } }
